@@ -1,0 +1,885 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Spicy Wallpapers</title>
+  <style>
+    /* General Styles */
+    body {
+      font-family: Arial, sans-serif;
+      background: linear-gradient(135deg, #ff7e5f, #feb47b);
+      color: #333;
+      margin: 0;
+      padding: 0;
+    }
+
+    h1, h2 {
+      text-align: center;
+      margin-top: 20px;
+      color: #fff;
+      text-shadow: 2px 2px 4px rgba(0, 0, 0, 0.5);
+    }
+
+    .container {
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: center;
+      gap: 15px;
+      margin: 20px auto;
+      max-width: 1200px;
+    }
+
+    .wallpaper {
+      position: relative;
+      width: 200px;
+      height: 300px;
+      border-radius: 10px;
+      overflow: hidden;
+      box-shadow: 0 4px 6px rgba(0, 0, 0, 0.2);
+      transition: transform 0.3s ease, box-shadow 0.3s ease;
+    }
+
+    .wallpaper:hover {
+      transform: scale(1.05);
+      box-shadow: 0 6px 10px rgba(0, 0, 0, 0.3);
+    }
+
+    .wallpaper img {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+    }
+
+    .wallpaper button {
+      position: absolute;
+      bottom: 10px;
+      left: 50%;
+      transform: translateX(-50%);
+      background-color: #ff7e5f;
+      color: white;
+      border: none;
+      padding: 10px 15px;
+      border-radius: 5px;
+      cursor: pointer;
+      font-size: 14px;
+      box-shadow: 0 2px 4px rgba(0, 0, 0, 0.3);
+      transition: background-color 0.3s ease;
+    }
+
+    .wallpaper button:hover {
+      background-color: #feb47b;
+    }
+  </style>
+<style>
+  /* Add a gradient border effect to the wallpaper containers */
+  .wallpaper {
+    border: 5px solid transparent;
+    background-image: linear-gradient(white, white), linear-gradient(135deg, #ff7e5f, #feb47b);
+    background-origin: border-box;
+    background-clip: content-box, border-box;
+  }
+
+   /* Add a cool hover effect for the buttons */
+  .wallpaper button {
+    background: linear-gradient(135deg, #ff7e5f, #feb47b);
+    color: white;
+    font-weight: bold;
+    letter-spacing: 1px;
+  }
+
+  .wallpaper button:hover {
+    background: linear-gradient(135deg, #feb47b, #ff7e5f);
+    transform: scale(1.1);
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.3);
+  }
+
+  /* Add a subtle glow effect to the images on hover */
+  .wallpaper img:hover {
+    filter: brightness(1.1);
+    box-shadow: 0 8px 16px rgba(255, 126, 95, 0.5);
+    transition: all 0.3s ease-in-out;
+  }
+
+  /* Make the page responsive for mobile users */
+  @media (max-width: 768px) {
+    .container {
+      gap: 10px;
+    }
+
+    .wallpaper {
+      width: 150px;
+      height: 225px;
+    }
+
+    .wallpaper button {
+      font-size: 12px;
+      padding: 8px 10px;
+    }
+  }
+
+  /* Add a funky header animation */
+  h1 {
+    animation: glow 2s infinite alternate;
+  }
+
+  @keyframes glow {
+    from {
+      text-shadow: 0 0 10px #ff7e5f, 0 0 20px #ff7e5f, 0 0 30px #feb47b, 0 0 40px #feb47b;
+    }
+    to {
+      text-shadow: 0 0 20px #feb47b, 0 0 30px #ff7e5f, 0 0 40px #ff7e5f, 0 0 50px #feb47b;
+    }
+  }
+</style>
+<style>
+  /* Add a fade-in animation for the containers */
+  .container {
+    opacity: 0;
+    animation: fadeIn 2s ease-in forwards;
+  }
+
+  @keyframes fadeIn {
+    from {
+      opacity: 0;
+      transform: translateY(20px);
+    }
+    to {
+      opacity: 1;
+      transform: translateY(0);
+    }
+  }
+
+  /* Add a bounce effect to wallpapers on hover */
+  .wallpaper:hover {
+    animation: bounce 0.5s ease-in-out;
+  }
+
+  @keyframes bounce {
+    0%, 100% {
+      transform: translateY(0);
+    }
+    50% {
+      transform: translateY(-10px);
+    }
+  }
+
+  /* Add a subtle background pulse animation */
+  body {
+    animation: pulseBackground 10s infinite alternate;
+  }
+
+  @keyframes pulseBackground {
+    from {
+      background: linear-gradient(135deg, #ff7e5f, #feb47b);
+    }
+    to {
+      background: linear-gradient(135deg, #feb47b, #ff7e5f);
+    }
+  }
+</style>
+<style>
+  /* Add a placeholder effect for lazy-loaded images */
+  img {
+    background: #ccc;
+    display: block;
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    transition: opacity 0.5s ease-in-out;
+    opacity: 0;
+  }
+
+  img.loaded {
+    opacity: 1;
+  }
+</style>
+
+</head>
+<body>
+   <!-- Free Wallpapers Section -->
+  <div id="freeGallery" style="display: flex; flex-wrap: wrap; gap: 20px; justify-content: center;">
+<div class="wallpaper" style="width: 200px; cursor: pointer;">
+      <img src="../images/free/gtav.jpg" alt="GTAV" style="width: 100%; border-radius: 10px;">
+    </div>
+    <div class="wallpaper" style="width: 200px; cursor: pointer;">
+      <img src="../images/free/bakugo.jpg" alt="my hero academia" style="width: 100%; border-radius: 10px;">
+    </div>
+ <div class="wallpaper" style="width: 200px; cursor: pointer;">
+      <img src="../images/free/batman.jpg" alt="DCs" style="width: 100%; border-radius: 10px;">
+    </div>
+ <div class="wallpaper" style="width: 200px; cursor: pointer;">
+      <img src="../images/free/captainmeliodas.jpg" alt="sevendeadlysins" style="width: 100%; border-radius: 10px;">
+    </div>
+ <div class="wallpaper" style="width: 200px; cursor: pointer;">
+      <img src="../images/free/ninetailsjinchuriki.jpg" alt="narutoshipudden" style="width: 100%; border-radius: 10px;">
+    </div>
+ <div class="wallpaper" style="width: 200px; cursor: pointer;">
+      <img src="../images/free/sonicboom.jpg" alt="sonicthehedgehog" style="width: 100%; border-radius: 10px;">
+    </div>
+ <div class="wallpaper" style="width: 200px; cursor: pointer;">
+      <img src="../images/free/vegeta.jpg" alt="Dragon Ball Z" style="width: 100%; border-radius: 10px;">
+    </div>
+ <div class="wallpaper" style="width: 200px; cursor: pointer;">
+      <img src="../images/free/greenLantern.jpg" alt="DCs" style="width: 100%; border-radius: 10px;">
+    </div>
+ <div class="wallpaper" style="width: 200px; cursor: pointer;">
+      <img src="../images/free/meliodas.jpg" alt="Seven Deadly Sins" style="width: 100%; border-radius: 10px;">
+    </div>
+ <div class="wallpaper" style="width: 200px; cursor: pointer;">
+      <img src="../images/free/sonic the hedgehog.jpg" alt="Sonic The Hedgehog" style="width: 100%; border-radius: 10px;">
+    </div>
+ <div class="wallpaper" style="width: 200px; cursor: pointer;">
+      <img src="../images/free/miles.jpg" alt="Miles Morales" style="width: 100%; border-radius: 10px;">
+    </div>
+ <div class="wallpaper" style="width: 200px; cursor: pointer;">
+      <img src="../images/free/superman.jpg" alt="Dcs" style="width: 100%; border-radius: 10px;">
+    </div>
+ <div class="wallpaper" style="width: 200px; cursor: pointer;">
+      <img src="../images/free/hightech.jpg" alt="Ironman Nanotech" style="width: 100%; border-radius: 10px;">
+    </div>
+ <div class="wallpaper" style="width: 200px; cursor: pointer;">
+      <img src="../images/free/sun jin woo.jpg" alt="Solo Leveling" style="width: 100%; border-radius: 10px;">
+    </div>
+ <div class="wallpaper" style="width: 200px; cursor: pointer;">
+      <img src="../images/free/zoro.jpg" alt="One Piece" style="width: 100%; border-radius: 10px;">
+    </div>
+ <div class="wallpaper" style="width: 200px; cursor: pointer;">
+      <img src="../images/free/assasinscreed.jpg" alt="Assasins Creed" style="width: 100%; border-radius: 10px;">
+    </div>
+ <div class="wallpaper" style="width: 200px; cursor: pointer;">
+      <img src="../images/free/gonandkilua.jpg" alt="Hunter x Hunter" style="width: 100%; border-radius: 10px;">
+    </div>
+ <div class="wallpaper" style="width: 200px; cursor: pointer;">
+      <img src="../images/free/kilua.jpg" alt="Hunter x Hunter" style="width: 100%; border-radius: 10px;">
+    </div>
+ <div class="wallpaper" style="width: 200px; cursor: pointer;">
+      <img src="../images/free/overhaul.jpg" alt="My Hero Academia" style="width: 100%; border-radius: 10px;">
+    </div>
+ <div class="wallpaper" style="width: 200px; cursor: pointer;">
+      <img src="../images/free/spiderman.jpg" alt="The Amazing Spiderman 2" style="width: 100%; border-radius: 10px;">
+    </div>
+ <div class="wallpaper" style="width: 200px; cursor: pointer;">
+      <img src="../images/free/youngmasterkilua.jpg" alt="Hunter x Hunter" style="width: 100%; border-radius: 10px;">
+    </div>
+ <div class="wallpaper" style="width: 200px; cursor: pointer;">
+      <img src="../images/free/wind.jpg" alt="Wind Breaker" style="width: 100%; border-radius: 10px;">
+    </div>
+ <div class="wallpaper" style="width: 200px; cursor: pointer;">
+      <img src="../images/free/sonicfriends.jpg" alt="Sonic The Hedgehog" style="width: 100%; border-radius: 10px;">
+    </div>
+ <div class="wallpaper" style="width: 200px; cursor: pointer;">
+      <img src="../images/free/slygirl.jpg" alt="Black" style="width: 100%; border-radius: 10px;">
+    </div>
+<div class="wallpaper" style="width: 200px; cursor: pointer;">
+      <img src="../images/free/pretty.jpg" alt="Nice" style="width: 100%; border-radius: 10px;">
+    </div>
+<div class="wallpaper" style="width: 200px; cursor: pointer;">
+      <img src="../images/free/judgement2.jpg" alt="Nice" style="width: 100%; border-radius: 10px;">
+    </div>
+<div class="wallpaper" style="width: 200px; cursor: pointer;">
+      <img src="../images/free/kaiju.jpg" alt="Kaiju No 8" style="width: 100%; border-radius: 10px;">
+    </div>
+<div class="wallpaper" style="width: 200px; cursor: pointer;">
+      <img src="../images/free/killua.jpg" alt="Hunter x Hunter" style="width: 100%; border-radius: 10px;">
+    </div>
+<div class="wallpaper" style="width: 200px; cursor: pointer;">
+      <img src="../images/free/judgement.jpg" alt="Nice" style="width: 100%; border-radius: 10px;">
+    </div>
+<div class="wallpaper" style="width: 200px; cursor: pointer;">
+      <img src="../images/free/gon.jpg" alt="Hunter x Hunter" style="width: 100%; border-radius: 10px;">
+    </div>
+<div class="wallpaper" style="width: 200px; cursor: pointer;">
+      <img src="../images/free/captain.jpg" alt="Seven Deadly Sins" style="width: 100%; border-radius: 10px;">
+    </div>
+<div class="wallpaper" style="width: 200px; cursor: pointer;">
+      <img src="../images/free/assasination.jpg" alt="Assasination Classroom" style="width: 100%; border-radius: 10px;">
+    </div>
+
+      <!-- Add more wallpapers -->
+  </div>
+  <!-- Premium Wallpapers Section -->
+  <div id="premiumGallery" style="display: flex; flex-wrap: wrap; gap: 20px; justify-content: center;">
+    <div class="wallpaper" style="width: 250px; cursor: pointer;">
+      <img src="images/premium/starry-night.jpg" alt="Starry Night Sky" style="width: 100%; border-radius: 10px;">
+    </div>
+    <div class="wallpaper" style="width: 250px; cursor: pointer;">
+      <img src="images/premium/golden-forest.jpg" alt="Golden Forest" style="width: 100%; border-radius: 10px;">
+    </div>
+    <!-- Add more wallpapers -->
+  </div>
+
+  <!-- Favorites Section -->
+  <div id="favoritesSection" style="text-align: center; margin: 40px 0;">
+    <h2 style="color: #333;">Your Favorites ❤</h2>
+    <div id="favoritesGallery" style="display: flex; flex-wrap: wrap; gap: 20px; justify-content: center;"></div>
+  </div>
+
+  <!-- Add your JavaScript below -->
+  <h1>Welcome to Spicy Wallpapers</h1>
+  <h2>Free Wallpapers</h2>
+  <div class="container" id="freeGallery"></div>
+
+  <script>
+    const freeGallery = document.getElementById('freeGallery');
+    const freeFolder = './images/';
+    const freeCount = 100;
+
+    for (let i = 1; i <= freeCount; i++) {
+      const wallpaperDiv = document.createElement('div');
+      wallpaperDiv.className = 'wallpaper';
+
+      const img = document.createElement('img');
+      img.src = `${freeFolder}wallpaper_${String(i).padStart(3, '0')}.jpg`;
+      img.alt = `Wallpaper ${i}`;
+
+      const button = document.createElement('button');
+      button.textContent = 'Download';
+      button.onclick = () => {
+        const link = document.createElement('a');
+        link.href = img.src;
+        link.download = `wallpaper_${String(i).padStart(3, '0')}.jpg`;
+        document.body.appendChild(link);
+        link.click();
+        document.body.removeChild(link);
+      };
+
+      wallpaperDiv.appendChild(img);
+      wallpaperDiv.appendChild(button);
+      freeGallery.appendChild(wallpaperDiv);
+    }
+  </script>
+<h2>Premium Wallpapers</h2>
+<div class="container" id="premiumGallery"></div>
+
+<script>
+  const premiumGallery = document.getElementById('premiumGallery');
+  const premiumFolder = './images/';
+  const premiumCount = 50;
+
+  for (let i = 101; i <= 150; i++) {
+    const wallpaperDiv = document.createElement('div');
+    wallpaperDiv.className = 'wallpaper';
+
+    const img = document.createElement('img');
+    img.src = `${premiumFolder}wallpaper_${String(i).padStart(3, '0')}.jpg`;
+    img.alt = `Premium Wallpaper ${i}`;
+
+    const button = document.createElement('button');
+    button.textContent = 'Download';
+    button.onclick = () => {
+      const link = document.createElement('a');
+      link.href = img.src;
+      link.download = `wallpaper_${String(i).padStart(3, '0')}.jpg`;
+      document.body.appendChild(link);
+      link.click();
+      document.body.removeChild(link);
+    };
+
+    wallpaperDiv.appendChild(img);
+    wallpaperDiv.appendChild(button);
+    premiumGallery.appendChild(wallpaperDiv);
+  }
+</script>
+<script>
+  // Add a dynamic welcome message
+  const welcomeMessage = document.createElement('div');
+  welcomeMessage.style.position = 'fixed';
+  welcomeMessage.style.top = '10px';
+  welcomeMessage.style.left = '50%';
+  welcomeMessage.style.transform = 'translateX(-50%)';
+  welcomeMessage.style.background = 'rgba(0, 0, 0, 0.7)';
+  welcomeMessage.style.color = '#fff';
+  welcomeMessage.style.padding = '10px 20px';
+  welcomeMessage.style.borderRadius = '5px';
+  welcomeMessage.style.fontSize = '18px';
+  welcomeMessage.style.boxShadow = '0 4px 6px rgba(0, 0, 0, 0.3)';
+  welcomeMessage.style.animation = 'fadeOut 5s forwards';
+  welcomeMessage.textContent = 'Welcome to Spicy Wallpapers!';
+  document.body.appendChild(welcomeMessage);
+
+  // Fade-out animation for the welcome message
+  const styleTag = document.createElement('style');
+  styleTag.textContent = `
+    @keyframes fadeOut {
+      0% {
+        opacity: 1;
+      }
+      100% {
+        opacity: 0;
+      }
+    }
+  `;
+  document.head.appendChild(styleTag);
+
+  // Add a scroll-to-top button
+  const scrollTopBtn = document.createElement('button');
+  scrollTopBtn.textContent = '⬆ Top';
+  scrollTopBtn.style.position = 'fixed';
+  scrollTopBtn.style.bottom = '20px';
+  scrollTopBtn.style.right = '20px';
+  scrollTopBtn.style.background = '#ff7e5f';
+  scrollTopBtn.style.color = '#fff';
+  scrollTopBtn.style.border = 'none';
+  scrollTopBtn.style.padding = '10px 15px';
+  scrollTopBtn.style.borderRadius = '50px';
+  scrollTopBtn.style.boxShadow = '0 4px 6px rgba(0, 0, 0, 0.3)';
+  scrollTopBtn.style.cursor = 'pointer';
+  scrollTopBtn.style.fontSize = '18px';
+  scrollTopBtn.style.transition = 'background 0.3s ease';
+  scrollTopBtn.style.display = 'none'; // Hidden by default
+  scrollTopBtn.onclick = () => window.scrollTo({ top: 0, behavior: 'smooth' });
+  document.body.appendChild(scrollTopBtn);
+
+  // Show the scroll-to-top button on scroll
+  window.addEventListener('scroll', () => {
+    if (window.scrollY > 300) {
+      scrollTopBtn.style.display = 'block';
+    } else {
+      scrollTopBtn.style.display = 'none';
+    }
+  });
+
+  // Add a random wallpaper highlight effect
+  setInterval(() => {
+    const wallpapers = document.querySelectorAll('.wallpaper');
+    const randomIndex = Math.floor(Math.random() * wallpapers.length);
+    wallpapers.forEach((wallpaper, index) => {
+      wallpaper.style.border = index === randomIndex ? '5px solid #feb47b' : '5px solid transparent';
+    });
+  }, 3000);
+</script>
+<div style="text-align: center; margin: 30px 0;">
+  <button id="showFree" style="background: #ff7e5f; color: white; border: none; padding: 10px 20px; border-radius: 5px; cursor: pointer;">Show Free Wallpapers</button>
+  <button id="showPremium" style="background: #feb47b; color: white; border: none; padding: 10px 20px; border-radius: 5px; cursor: pointer;">Show Premium Wallpapers</button>
+  <button id="showAll" style="background: #333; color: white; border: none; padding: 10px 20px; border-radius: 5px; cursor: pointer;">Show All Wallpapers</button>
+  <input type="text" id="searchInput" placeholder="Search wallpapers..." style="padding: 10px; width: 300px; border: 2px solid #feb47b; border-radius: 5px; margin-left: 10px;">
+</div>
+
+<script>
+  const freeGallery = document.getElementById('freeGallery');
+  const premiumGallery = document.getElementById('premiumGallery');
+  const showFreeBtn = document.getElementById('showFree');
+  const showPremiumBtn = document.getElementById('showPremium');
+  const showAllBtn = document.getElementById('showAll');
+  const searchInput = document.getElementById('searchInput');
+
+  // Show Free Wallpapers
+  showFreeBtn.addEventListener('click', () => {
+    freeGallery.style.display = 'flex';
+    premiumGallery.style.display = 'none';
+  });
+
+  // Show Premium Wallpapers
+  showPremiumBtn.addEventListener('click', () => {
+    freeGallery.style.display = 'none';
+    premiumGallery.style.display = 'flex';
+  });
+
+  // Show All Wallpapers
+  showAllBtn.addEventListener('click', () => {
+    freeGallery.style.display = 'flex';
+    premiumGallery.style.display = 'flex';
+  });
+
+  // Search Wallpapers
+  searchInput.addEventListener('input', (e) => {
+    const query = e.target.value.toLowerCase();
+    const allWallpapers = document.querySelectorAll('.wallpaper');
+    allWallpapers.forEach((wallpaper) => {
+      const altText = wallpaper.querySelector('img').alt.toLowerCase();
+      if (altText.includes(query)) {
+        wallpaper.style.display = 'block';
+      } else {
+        wallpaper.style.display = 'none';
+      }
+    });
+  });
+</script>
+<div style="text-align: center; margin: 20px 0; color: white; font-size: 18px;">
+  Free Wallpapers: <span id="freeCount">0</span> | Premium Wallpapers: <span id="premiumCount">0</span>
+</div>
+
+<script>
+  const freeCountEl = document.getElementById('freeCount');
+  const premiumCountEl = document.getElementById('premiumCount');
+
+  // Function to update counters
+  function updateCounters() {
+    const visibleFreeWallpapers = [...freeGallery.querySelectorAll('.wallpaper')].filter(
+      (wallpaper) => wallpaper.style.display !== 'none'
+    ).length;
+
+    const visiblePremiumWallpapers = [...premiumGallery.querySelectorAll('.wallpaper')].filter(
+      (wallpaper) => wallpaper.style.display !== 'none'
+    ).length;
+
+    freeCountEl.textContent = visibleFreeWallpapers;
+    premiumCountEl.textContent = visiblePremiumWallpapers;
+  }
+
+  // Update counters on page load
+  updateCounters();
+
+  // Update counters whenever a filter is applied
+  showFreeBtn.addEventListener('click', updateCounters);
+  showPremiumBtn.addEventListener('click', updateCounters);
+  showAllBtn.addEventListener('click', updateCounters);
+  searchInput.addEventListener('input', updateCounters);
+</script>
+<div style="text-align: center; margin: 30px 0;">
+  <button id="themeSwitcher" style="background: #333; color: white; border: none; padding: 10px 20px; border-radius: 5px; cursor: pointer;">Switch to Light Mode</button>
+</div>
+
+<script>
+  const themeSwitcher = document.getElementById('themeSwitcher');
+  let isDarkMode = true;
+
+  themeSwitcher.addEventListener('click', () => {
+    if (isDarkMode) {
+      document.body.style.background = '#f5f5f5';
+      document.body.style.color = '#333';
+      themeSwitcher.textContent = 'Switch to Dark Mode';
+      isDarkMode = false;
+    } else {
+      document.body.style.background = 'linear-gradient(135deg, #ff7e5f, #feb47b)';
+      document.body.style.color = '#fff';
+      themeSwitcher.textContent = 'Switch to Light Mode';
+      isDarkMode = true;
+    }
+  });
+</script>
+<script>
+  document.addEventListener('keydown', (e) => {
+    switch (e.key) {
+      case 'f': // Press 'F' to show Free Wallpapers
+        freeGallery.style.display = 'flex';
+        premiumGallery.style.display = 'none';
+        updateCounters();
+        break;
+      case 'p': // Press 'P' to show Premium Wallpapers
+        freeGallery.style.display = 'none';
+        premiumGallery.style.display = 'flex';
+        updateCounters();
+        break;
+      case 'a': // Press 'A' to show All Wallpapers
+        freeGallery.style.display = 'flex';
+        premiumGallery.style.display = 'flex';
+        updateCounters();
+        break;
+      case 't': // Press 'T' to toggle Theme
+        themeSwitcher.click();
+        break;
+      case 'Escape': // Press 'Esc' to clear search
+        searchInput.value = '';
+        searchInput.dispatchEvent(new Event('input'));
+        updateCounters();
+        break;
+    }
+  });
+</script>
+<script>
+  document.addEventListener('keydown', (event) => {
+    switch (event.key) {
+      case 'f': // Press 'f' to show Free Wallpapers
+        freeGallery.style.display = 'flex';
+        premiumGallery.style.display = 'none';
+        updateCounters();
+        break;
+      case 'p': // Press 'p' to show Premium Wallpapers
+        freeGallery.style.display = 'none';
+        premiumGallery.style.display = 'flex';
+        updateCounters();
+        break;
+      case 'a': // Press 'a' to show All Wallpapers
+        freeGallery.style.display = 'flex';
+        premiumGallery.style.display = 'flex';
+        updateCounters();
+        break;
+      case 't': // Press 't' to toggle between Light and Dark Mode
+        themeSwitcher.click();
+        break;
+      case 'ArrowUp': // Press 'ArrowUp' to scroll to the top
+        window.scrollTo({ top: 0, behavior: 'smooth' });
+        break;
+    }
+  });
+</script>
+<script>
+  const lazyLoadImages = () => {
+    const images = document.querySelectorAll('img');
+    const config = {
+      root: null,
+      rootMargin: '0px',
+      threshold: 0.1,
+    };
+
+    const imageObserver = new IntersectionObserver((entries, observer) => {
+      entries.forEach((entry) => {
+        if (entry.isIntersecting) {
+          const img = entry.target;
+          img.src = img.dataset.src; // Load the real image
+          img.classList.add('loaded'); // Add a class for styling
+          observer.unobserve(img); // Stop observing once loaded
+        }
+      });
+    }, config);
+
+    images.forEach((img) => {
+      imageObserver.observe(img);
+    });
+  };
+
+  // Update image src to use lazy loading
+  document.querySelectorAll('img').forEach((img) => {
+    const originalSrc = img.src;
+    img.dataset.src = originalSrc; // Store original src in data attribute
+    img.src = ''; // Set src to empty initially
+  });
+
+  // Trigger lazy loading
+  lazyLoadImages();
+</script>
+<!-- Pop-Up Modal -->
+<div id="wallpaperModal" style="display: none; position: fixed; top: 0; left: 0; width: 100%; height: 100%; background: rgba(0,0,0,0.8); z-index: 9999; justify-content: center; align-items: center;">
+  <div style="background: #fff; padding: 20px; border-radius: 10px; text-align: center; max-width: 500px; width: 90%;">
+    <img id="modalImage" src="" alt="Wallpaper Preview" style="max-width: 100%; border-radius: 5px; margin-bottom: 20px;">
+    <p id="modalDescription" style="margin-bottom: 20px; font-size: 16px; color: #333;">Wallpaper Description</p>
+    <button id="downloadBtn" style="background: #ff7e5f; color: white; border: none; padding: 10px 20px; border-radius: 5px; cursor: pointer;">Download</button>
+    <button id="closeModal" style="background: #333; color: white; border: none; padding: 10px 20px; border-radius: 5px; cursor: pointer; margin-left: 10px;">Close</button>
+  </div>
+</div>
+
+<script>
+  const modal = document.getElementById('wallpaperModal');
+  const modalImage = document.getElementById('modalImage');
+  const modalDescription = document.getElementById('modalDescription');
+  const downloadBtn = document.getElementById('downloadBtn');
+  const closeModal = document.getElementById('closeModal');
+
+  // Add click event to each wallpaper
+  document.querySelectorAll('.wallpaper').forEach((wallpaper) => {
+    wallpaper.addEventListener('click', () => {
+      const img = wallpaper.querySelector('img');
+      modalImage.src = img.dataset.src || img.src; // Use lazy-loaded src if available
+      modalDescription.textContent = img.alt; // Use alt text as description
+      downloadBtn.onclick = () => window.open(img.dataset.src || img.src, '_blank'); // Open image in new tab for download
+      modal.style.display = 'flex';
+    });
+  });
+
+  // Close modal
+  closeModal.addEventListener('click', () => {
+    modal.style.display = 'none';
+  });
+
+  // Close modal when clicking outside
+  modal.addEventListener('click', (e) => {
+    if (e.target === modal) {
+      modal.style.display = 'none';
+    }
+  });
+</script>
+<script>
+  // Function to create star rating widgets
+  const createRatingWidget = (wallpaper) => {
+    const ratingDiv = document.createElement('div');
+    ratingDiv.className = 'rating';
+    ratingDiv.style.display = 'flex';
+    ratingDiv.style.gap = '5px';
+    ratingDiv.style.marginTop = '10px';
+
+    for (let i = 1; i <= 5; i++) {
+      const star = document.createElement('span');
+      star.textContent = '☆'; // Empty star
+      star.style.fontSize = '20px';
+      star.style.cursor = 'pointer';
+      star.style.color = '#ff7e5f';
+
+      // Add hover effect
+      star.addEventListener('mouseover', () => {
+        for (let j = 0; j < i; j++) {
+          ratingDiv.children[j].textContent = '★'; // Filled star
+        }
+      });
+
+      // Reset stars on mouseout
+      star.addEventListener('mouseout', () => {
+        for (let j = 0; j < 5; j++) {
+          ratingDiv.children[j].textContent = j < wallpaper.dataset.rating ? '★' : '☆';
+        }
+      });
+
+      // Set rating on click
+      star.addEventListener('click', () => {
+        wallpaper.dataset.rating = i; // Save rating in dataset
+        for (let j = 0; j < 5; j++) {
+          ratingDiv.children[j].textContent = j < i ? '★' : '☆';
+        }
+        alert(`You rated this wallpaper ${i} star(s)! ✨`);
+      });
+
+      ratingDiv.appendChild(star);
+    }
+
+    return ratingDiv;
+  };
+
+  // Attach rating widgets to each wallpaper
+  document.querySelectorAll('.wallpaper').forEach((wallpaper) => {
+    wallpaper.dataset.rating = 0; // Default rating
+    const ratingWidget = createRatingWidget(wallpaper);
+    wallpaper.appendChild(ratingWidget);
+  });
+</script>
+<div id="favoritesSection" style="text-align: center; margin: 40px 0;">
+  <h2 style="color: #333;">Your Favorites ❤</h2>
+  <div id="favoritesGallery" style="display: flex; flex-wrap: wrap; gap: 20px; justify-content: center;"></div>
+</div>
+
+<script>
+  const favoritesGallery = document.getElementById('favoritesGallery');
+
+  document.querySelectorAll('.wallpaper').forEach((wallpaper) => {
+    const favoriteBtn = document.createElement('button');
+    favoriteBtn.textContent = '❤ Add to Favorites';
+    favoriteBtn.style.marginTop = '10px';
+    favoriteBtn.style.padding = '5px 10px';
+    favoriteBtn.style.border = 'none';
+    favoriteBtn.style.borderRadius = '5px';
+    favoriteBtn.style.background = '#ff7e5f';
+    favoriteBtn.style.color = '#fff';
+    favoriteBtn.style.cursor = 'pointer';
+
+    // Add to favorites on button click
+    favoriteBtn.addEventListener('click', () => {
+      if (!wallpaper.classList.contains('favorited')) {
+        const favoriteClone = wallpaper.cloneNode(true);
+        favoriteClone.querySelector('button').remove(); // Remove button from clone
+        favoritesGallery.appendChild(favoriteClone);
+        wallpaper.classList.add('favorited');
+        favoriteBtn.textContent = '✅ Added to Favorites';
+        favoriteBtn.style.background = '#333';
+      } else {
+        alert('This wallpaper is already in your favorites! 😊');
+      }
+    });
+
+    wallpaper.appendChild(favoriteBtn);
+  });
+</script>
+<script>
+  document.querySelectorAll('.wallpaper').forEach((wallpaper) => {
+    const shareBtn = document.createElement('button');
+    shareBtn.textContent = '📤 Share';
+    shareBtn.style.marginTop = '10px';
+    shareBtn.style.padding = '5px 10px';
+    shareBtn.style.border = 'none';
+    shareBtn.style.borderRadius = '5px';
+    shareBtn.style.background = '#feb47b';
+    shareBtn.style.color = '#fff';
+    shareBtn.style.cursor = 'pointer';
+
+    // Share functionality
+    shareBtn.addEventListener('click', () => {
+      const img = wallpaper.querySelector('img');
+      const wallpaperUrl = img.dataset.src || img.src; // Use lazy-loaded src if available
+      const shareText = `Check out this awesome wallpaper: ${wallpaperUrl}`;
+      const encodedText = encodeURIComponent(shareText);
+
+      // Create a pop-up with sharing options
+      const shareOptions = `
+        <div style="background: #fff; padding: 20px; border-radius: 10px; text-align: center; max-width: 400px; margin: auto;">
+          <h3 style="color: #333;">Share Wallpaper 📤</h3>
+          <button onclick="window.open('https://twitter.com/intent/tweet?text=${encodedText}', '_blank')" style="background: #1DA1F2; color: white; border: none; padding: 10px 20px; border-radius: 5px; cursor: pointer; margin: 5px;">Twitter</button>
+          <button onclick="window.open('https://www.facebook.com/sharer/sharer.php?u=${wallpaperUrl}', '_blank')" style="background: #1877F2; color: white; border: none; padding: 10px 20px; border-radius: 5px; cursor: pointer; margin: 5px;">Facebook</button>
+          <button onclick="navigator.clipboard.writeText('${wallpaperUrl}')" style="background: #333; color: white; border: none; padding: 10px 20px; border-radius: 5px; cursor: pointer; margin: 5px;">Copy Link</button>
+        </div>
+      `;
+      const modal = document.createElement('div');
+      modal.style.position = 'fixed';
+      modal.style.top = '0';
+      modal.style.left = '0';
+      modal.style.width = '100%';
+      modal.style.height = '100%';
+      modal.style.background = 'rgba(0, 0, 0, 0.8)';
+      modal.style.zIndex = '9999';
+      modal.style.display = 'flex';
+      modal.style.justifyContent = 'center';
+      modal.style.alignItems = 'center';
+      modal.innerHTML = shareOptions;
+      modal.addEventListener('click', () => modal.remove()); // Close modal when clicking outside
+      document.body.appendChild(modal);
+    });
+
+    wallpaper.appendChild(shareBtn);
+  });
+</script>
+<script>
+  const scrollToSection = (sectionId) => {
+    const section = document.getElementById(sectionId);
+    section.scrollIntoView({ behavior: 'smooth' });
+  };
+
+  // Add navigation buttons for sections
+  const navBar = document.createElement('div');
+  navBar.style.position = 'fixed';
+  navBar.style.top = '10px';
+  navBar.style.left = '50%';
+  navBar.style.transform = 'translateX(-50%)';
+  navBar.style.background = 'rgba(0, 0, 0, 0.8)';
+  navBar.style.color = '#fff';
+  navBar.style.padding = '10px 20px';
+  navBar.style.borderRadius = '10px';
+  navBar.style.display = 'flex';
+  navBar.style.gap = '15px';
+  navBar.style.zIndex = '9999';
+  navBar.style.boxShadow = '0 4px 6px rgba(0, 0, 0, 0.3)';
+
+  const sections = [
+    { id: 'freeGallery', label: 'Free Wallpapers' },
+    { id: 'premiumGallery', label: 'Premium Wallpapers' },
+    { id: 'favoritesSection', label: 'Favorites' },
+  ];
+
+  sections.forEach((section) => {
+    const button = document.createElement('button');
+    button.textContent = section.label;
+    button.style.background = '#ff7e5f';
+    button.style.color = '#fff';
+    button.style.border = 'none';
+    button.style.padding = '5px 10px';
+    button.style.borderRadius = '5px';
+    button.style.cursor = 'pointer';
+    button.style.fontSize = '14px';
+    button.addEventListener('click', () => scrollToSection(section.id));
+    navBar.appendChild(button);
+  });
+
+  document.body.appendChild(navBar);
+
+  // Add fade-in effect for sections
+  const sectionsToAnimate = sections.map((section) => document.getElementById(section.id));
+
+  const observer = new IntersectionObserver(
+    (entries) => {
+      entries.forEach((entry) => {
+        if (entry.isIntersecting) {
+          entry.target.style.opacity = '1';
+          entry.target.style.transform = 'translateY(0)';
+        }
+      });
+    },
+    { threshold: 0.1 }
+  );
+
+  sectionsToAnimate.forEach((section) => {
+    section.style.opacity = '0';
+    section.style.transform = 'translateY(50px)';
+    section.style.transition = 'opacity 0.5s ease, transform 0.5s ease';
+    observer.observe(section);
+  });
+</script>
+
+</body>
+</html>
